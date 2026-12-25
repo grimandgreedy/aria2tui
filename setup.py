@@ -40,9 +40,6 @@ setuptools.setup(
     package_data={
         'aria2tui': ['data/config.toml'],
     },
-    data_files=[
-        ('~/.config/aria2tui', ['src/aria2tui/data/config.toml']),
-    ],
     python_requires = ">=3.9",
     install_requires = [
         "plotille",
